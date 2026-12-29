@@ -882,6 +882,15 @@ wheels = [
 ]
 
 [[package]]
+name = "heaven-sdk"
+version = "0.12.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/57/8762a727e8f4be61ec30f87676a435e09e00e8c3bf693ddc4673a96ea1e7/heaven_sdk-0.12.2.tar.gz", hash = "sha256:d5443dffc652cf298001c99168824c09999bcba7796ce692ec1c814d0042af43", size = 146899, upload-time = "2026-12-26T23:08:04.539Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/32/8b/218fc7768266bdbd65368810ed302c86bdf485233dd80a348ee8de8e604d/heaven_sdk-0.12.2-py3-none-any.whl", hash = "sha256:a6406617e3c2e9551715dedabaf6d977f1b7a985f47c4ee50914642f2f58dbc4", size = 76963, upload-time = "2026-12-26T23:08:03.408Z" },
+]
+
+[[package]]
 name = "hpack"
 version = "4.2.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2084,6 +2093,7 @@ source = { editable = "." }
 dependencies = [
     { name = "daytona", extra = ["v0-sdk"] },
     { name = "e2b" },
+    { name = "heaven-sdk" },
     { name = "httpx" },
     { name = "pydantic" },
     { name = "pyyaml" },
@@ -2102,6 +2112,7 @@ dev = [
 requires-dist = [
     { name = "daytona", extras = ["v0-sdk"], specifier = "==2.2.0" },
     { name = "e2b", specifier = "==2.66.0" },
+    { name = "heaven-sdk", specifier = "==0.12.2" },
     { name = "httpx", specifier = ">=0.27,<1" },
     { name = "pydantic", specifier = ">=2.9,<3" },
     { name = "pyyaml", specifier = ">=6,<7" },

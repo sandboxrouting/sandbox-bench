@@ -54,3 +54,18 @@ providers:
       - Free each month 200 vCPU-h, 400 GiB-h memory and 60,000 GiB-h storage; hard stops on the free plan.
       - Paid plans $50 or $500 a month, with usage over the fee billed.
       - Storage $0.000086/GiB-h, data transfer $0.02/GB.
+
+  heaven:
+    running:
+      usd_per_hour: 0.0162
+      basis: the small size, 2 vCPU and 4 GiB, is priced as one unit
+      source: https://heaven.dev/pricing
+      checked: 2026-12-29
+    paused:
+      usd_per_hour: 0.0
+      basis: a paused sandbox isn't billed
+      source: https://heaven.dev/pricing
+      checked: 2026-12-29
+    notes:
+      - Billed per second while a sandbox runs; disk is included.
+      - Prepaid credit; no monthly plan.

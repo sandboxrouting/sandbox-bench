@@ -25,6 +25,7 @@ dependencies = [
     "pyyaml>=6,<7",
     "daytona[v0-sdk]==2.2.0",
     "e2b==2.66.0",
+    "heaven-sdk==0.12.2",
 ]
 
 [project.urls]
